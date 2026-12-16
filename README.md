@@ -2,6 +2,17 @@
 
 Segmented 4,338 online retail customers using RFM (Recency, Frequency, Monetary) analysis.
 
+## Business Problem
+An online retailer wants to know which customers are most valuable, so marketing can focus on the right people instead of treating everyone the same.
+
+## What is RFM?
+RFM scores each customer on 3 things:
+- *Recency*: how recently they bought
+- *Frequency*: how often they buy
+- *Monetary*: how much they spend
+
+Customers are scored 1 to 5 on each and grouped into segments like Champions, Loyal, At Risk and Lost.
+
 *Tools:* Excel, Python (pandas), SQL (Oracle), Power BI
 *Dataset:* Online Retail II (Kaggle), Dec 2010 - Dec 2011
 
